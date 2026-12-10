@@ -1,0 +1,80 @@
+{
+  "info": {
+    "_postman_id": "dbdadcfd-b141-41b5-8a67-62525b069586",
+    "name": "Text-to-Speech Application API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60803485",
+    "_collection_link": "https://go.postman.co/collection/60803485-dbdadcfd-b141-41b5-8a67-62525b069586?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Generate speech",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"text\": \"Hello! Welcome to my Text-to-Speech application.\",\r\n  \"language\": \"en-US\",\r\n  \"voice\": \"en-US-AriaNeural\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http//127.0.0.1:5000/api/tts",
+          "host": [
+            "http"
+          ],
+          "path": [
+            "",
+            "127.0.0.1:5000",
+            "api",
+            "tts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get voices",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http//127.0.0.1:5000/api/voices",
+          "host": [
+            "http"
+          ],
+          "path": [
+            "",
+            "127.0.0.1:5000",
+            "api",
+            "voices"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http//127.0.0.1:5000/api/health",
+          "host": [
+            "http"
+          ],
+          "path": [
+            "",
+            "127.0.0.1:5000",
+            "api",
+            "health"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
