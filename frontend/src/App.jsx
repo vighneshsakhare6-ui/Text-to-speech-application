@@ -11,7 +11,7 @@ function App() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://127.0.0.1:5000/api/voices")
+    fetch("https://text-to-speech-application-soa1.onrender.com/api/voices")
       .then((response) => {
         if (!response.ok) throw new Error("Could not load voices");
         return response.json();
@@ -44,7 +44,7 @@ function App() {
     setAudioUrl("");
 
     try {
-      const response = await fetch("http://127.0.0.1:5000/api/tts", {
+      const response = await fetch("https://text-to-speech-application-soa1.onrender.com/api/tts", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -62,7 +62,7 @@ function App() {
         throw new Error(data.error || "Speech generation failed.");
       }
 
-      setAudioUrl(`http://127.0.0.1:5000${data.audio_url}`);
+      setAudioUrl(`https://text-to-speech-application-soa1.onrender.com${data.audio_url}`);
     } catch (err) {
       setError(err.message || "Something went wrong.");
     } finally {
